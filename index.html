@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<title>Nick &amp; Amy Stapleton | Campus Ministry in Southern Colorado</title>
+<meta name="description" content="Nick and Amy Stapleton direct Cru in Southern Colorado, reaching college students with the hope of Jesus. Partner with us.">
+<meta property="og:title" content="Nick &amp; Amy Stapleton | Campus Ministry in Southern Colorado">
+<meta property="og:description" content="We reach college students in Colorado Springs with the hope of Jesus — and we'd love your help.">
+<meta property="og:image" content="https://stapleton.sococru.com/images/share.jpg">
+<meta property="og:url" content="https://stapleton.sococru.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, direct, personal — a letter from Nick and Amy, clearly part of Cru
+   IDEA: a Cru campus piece set against the Front Range
+   PICTURE: full-bleed Springs skyline with Pikes Peak, then their own photos
+   COLOUR and TYPE: Cru primary palette (yellow, black, warm gray, white); Sora headlines, Inter body
+   LAYOUT: flush left, generous white space, yellow reserved for the giving actions */
+:root{--char:#000;--slate:#1a1a1a;--oak:#007890;--bone:#fff;--blue:#000;--green:#565652;--gray:#F0EFEE;--white:#fff;--max:1180px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--white);color:#000;font:17px/1.65 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Sora,"Helvetica Neue",Arial,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:18px}
+h1 em,h2 em{font-style:normal;font-weight:300}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 max(5vw,20px)}
+.band{padding:clamp(56px,8vw,112px) 0}
+.kicker{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;letter-spacing:.02em;color:#565652;margin:0 0 12px}
+.kicker::before{content:"";width:28px;height:4px;background:#FFD000;flex:none}
+.dark{background:#000;color:#fff}
+.dark .kicker{color:#FFD000}
+.gray{background:var(--gray)}
+.teal{background:#007890;color:#fff}
+.teal .kicker{color:rgba(255,255,255,.8)}
+.lemon{background:#F7F2E9}
+.lemon .kicker{color:#000}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;font:600 15px/1.2 Inter,sans-serif;text-decoration:none;border:2px solid currentColor;border-radius:4px;transition:background .15s,color .15s}
+.btn-gold{background:#FFD000;border-color:#FFD000;color:#000}
+.btn-gold:hover{background:#FFE378;border-color:#FFE378}
+.btn-line{color:var(--bone)}
+.btn-line:hover{background:var(--bone);color:var(--char)}
+a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid #FFD000;outline-offset:2px;box-shadow:0 0 0 7px #000}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.94);color:#fff;backdrop-filter:blur(6px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{font-family:Sora,sans-serif;font-weight:600;font-size:18px;letter-spacing:-.01em;text-decoration:none;white-space:nowrap;color:#fff}
+.nav{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:500}
+.nav a{text-decoration:none;opacity:.85}.nav a:hover{opacity:1}
+.nav .btn{min-height:40px;padding:8px 16px;opacity:1}
+@media (max-width:760px){.nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{position:relative;display:flex;align-items:center;color:#fff;background:#1a1a1a}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.82) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(40px,6vw,88px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero-photo{margin:0}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+@media (max-width:760px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-photo img{aspect-ratio:4/3;object-position:50% 22%}}
+.hero h1{font-size:clamp(40px,6.4vw,76px);max-width:15ch;color:#fff}
+.hero h1 em{color:#FFD000}
+.hero .kicker{color:rgba(255,255,255,.85)}
+.hero .lede{font-size:clamp(17px,2vw,20px);max-width:44ch;margin:20px 0 28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* moment */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:36px;border-top:4px solid #FFD000}
+.stat{padding:28px 28px 8px 0;border-right:1px solid rgba(0,0,0,.15)}
+.stat+.stat{padding-left:28px}.stat:last-child{border-right:0}
+.stat b{display:block;font-family:Sora,sans-serif;font-weight:700;letter-spacing:-.03em;font-size:clamp(48px,6vw,72px);line-height:1;color:#000;display:inline-block;background:linear-gradient(transparent 62%,#FFD000 62%,#FFD000 92%,transparent 92%);padding:0 4px;margin-left:-4px}
+.stat h3{font-size:20px;margin:12px 0 10px}
+.stat p{font-size:15px}
+.src{font-size:13px;color:#565652}
+@media (max-width:820px){.stats{grid-template-columns:minmax(0,1fr)}.stat,.stat+.stat{padding:24px 0 4px;border-right:0;border-bottom:1px solid rgba(0,0,0,.15)}.stat:last-child{border-bottom:0}}
+
+/* what we do */
+.mission{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.mission .quote{font-family:Sora,sans-serif;font-weight:300;font-size:clamp(28px,3.4vw,40px);line-height:1.15;letter-spacing:-.02em;color:#fff;margin:0 0 22px;max-width:20ch}
+.mission .quote strong{font-weight:700;color:#FFD000}
+.mission figure{margin:0}.mission figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.wbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:56px}
+.wbs div{border-top:2px solid #FFD000;padding-top:16px}
+.wbs h3{font-size:28px;color:#fff}
+.wbs p{font-size:15px;opacity:.85;margin:6px 0 0}
+@media (max-width:820px){.mission{grid-template-columns:minmax(0,1fr)}.wbs{grid-template-columns:minmax(0,1fr)}}
+
+/* who we are */
+.who{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.photos img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;background:#e2e0de;border-radius:4px}
+.who h2{margin-bottom:22px}
+.campuses{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 22px;padding:0;list-style:none}
+.campuses li{font-size:14px;font-weight:600;color:#000;background:#FFD000;padding:6px 12px;border-radius:4px}
+@media (max-width:820px){.who{grid-template-columns:minmax(0,1fr)}}
+.lead{font-family:Sora,sans-serif;font-weight:300;font-size:clamp(20px,2.2vw,24px);line-height:1.4;letter-spacing:-.01em;color:#000}
+
+/* featured story */
+.feature{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.vid.big .thumb{aspect-ratio:16/9;box-shadow:0 20px 50px rgba(0,0,0,.18)}
+.vid.big .play{width:72px;height:72px;left:24px;bottom:24px}
+.pq{margin:0 0 20px;padding-left:20px;border-left:4px solid #FFD000;font-family:Sora,sans-serif;font-weight:300;font-size:clamp(20px,2.2vw,24px);line-height:1.4;color:#000}
+.btn-dark{background:#000;border-color:#000;color:#fff;margin-top:6px}
+.btn-dark:hover{background:#333;border-color:#333}
+@media (max-width:820px){.feature{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#000;color:#FFD000;padding:3px 8px;border-radius:3px;margin-bottom:14px}
+
+/* videos */
+.videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:40px;max-width:980px}
+.vid{display:block;text-decoration:none;color:#000}
+.thumb{position:relative;aspect-ratio:16/9;background:#1a1a1a;overflow:hidden;border-radius:4px}
+.thumb img,.thumb iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.thumb .play{position:absolute;left:16px;bottom:16px;width:56px;height:56px;background:#FFD000;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,.25);display:grid;place-items:center;transition:transform .15s}
+.vid:hover .play{transform:scale(1.06)}
+.play svg{width:20px;height:20px;margin-left:3px}
+.vid h3{font-size:20px;margin:14px 0 4px}
+.vid p{font-size:14px;opacity:.75;margin:0}
+@media (max-width:600px){.videos{grid-template-columns:minmax(0,1fr)}}
+
+/* help */
+.help{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.goal{background:#FFD000;color:#000;padding:clamp(28px,4vw,44px);border-radius:4px}
+.goal b{display:block;font-family:Sora,sans-serif;font-weight:700;letter-spacing:-.04em;font-size:clamp(72px,10vw,112px);line-height:.9;color:#000}
+.goal h3{font-size:24px;margin:8px 0 14px}
+.goal .btn{display:flex;background:#000;border-color:#000;color:#fff}
+.goal .btn:hover{background:#333;border-color:#333}
+.goal p{font-size:15px}
+@media (max-width:820px){.help{grid-template-columns:minmax(0,1fr)}}
+
+/* next steps */
+.steps-main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:36px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.ico{width:40px;height:40px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.step.big{padding:28px}
+.step.big .ico{width:52px;height:52px}
+.step.big:not(.primary){border:2px solid #000;border-left:6px solid #FFD000}
+.step.big strong{font-size:24px}
+@media (max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{display:flex;flex-direction:column;gap:4px;padding:20px 22px;background:#fff;border:1px solid #e0ddd8;border-radius:4px;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.step{border-left:4px solid #FFD000}
+.step:hover{border-color:#000;border-left-color:#FFD000;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.step strong{font-family:Sora,sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em}
+.step span{font-size:14px;opacity:.8;overflow-wrap:anywhere}
+.step.primary{background:#FFD000;border-color:#FFD000;color:#000}
+.step.primary span{opacity:.85}
+@media (max-width:600px){.steps-main{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:#000;color:rgba(255,255,255,.75);font-size:14px;padding:32px 0}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+footer .wrap>div{display:flex;align-items:center;gap:16px}
+footer img{height:40px;width:auto}
+footer a{color:#FFD000;font-weight:600}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Nick &amp; Amy Stapleton</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#who">Who we are</a>
+      <a href="#mission">Our mission</a>
+      <a href="#madi">Stories</a>
+      <a class="btn btn-gold" href="#next">Let's connect</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="bg" src="images/springs.webp" alt="" fetchpriority="high">
+    <div class="wrap hero-grid">
+      <figure class="hero-photo"><img src="images/nick-amy.webp" alt="Nick and Amy Stapleton" fetchpriority="high"></figure>
+      <div class="hero-text">
+        <p class="kicker">Campus ministers · Cru Southern Colorado</p>
+        <h1>Hi, we're <em>Nick and Amy</em></h1>
+        <p class="lede">We reach college students in Colorado Springs with the hope of Jesus — and we'd love your help.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="#who">Get to know us</a>
+          <a class="btn btn-line" href="#madi">Watch Madi's story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band gray" id="who">
+    <div class="wrap who">
+      <div class="photos">
+        <img src="images/family.webp" alt="The Stapleton family with their three sons" loading="lazy">
+      </div>
+      <div>
+        <p class="kicker">Who we are</p>
+        <h2>Nick &amp; Amy</h2>
+        <p class="lead">We love meeting students at one of the most pivotal seasons of their lives and helping them follow Jesus for a lifetime. We believe the four years of college shape the next fifty.</p>
+        <p>We serve as the directors of Cru in Southern Colorado across four campuses:</p>
+        <ul class="campuses">
+          <li>UCCS</li><li>Colorado College</li><li>Pikes Peak State College</li><li>CSU–Pueblo</li>
+        </ul>
+        <p>As students at Ohio University, the Lord used Cru to transform our lives. We've been on staff with Cru since 2009 and moved to Colorado Springs in 2018.</p>
+        <p>Nick holds a Master of Divinity and Amy a Master of Arts in Theology, both from Trinity Evangelical Divinity School.</p>
+        <p>We have three young sons and love calling the Springs home!</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="madi">
+    <div class="wrap feature">
+      <a class="vid big" href="https://www.youtube.com/watch?v=CFOdEYJoXdo" data-id="CFOdEYJoXdo" aria-label="Watch Madi's story">
+        <div class="thumb">
+          <img src="https://i.ytimg.com/vi/CFOdEYJoXdo/maxresdefault.jpg" alt="" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/CFOdEYJoXdo/hqdefault.jpg';this.onerror=()=>this.remove()">
+          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#000"/></svg></span>
+        </div>
+      </a>
+      <div>
+        <p class="kicker">A student's story</p>
+        <h2>Meet <em>Madi</em></h2>
+        <blockquote class="pq">“I always wondered if anybody really saw me. But now I know that only God fully sees me and fully loves me.”</blockquote>
+        <p>Madi spent most of her life feeling alone. During her first week at UCCS, someone from Cru handed her a spiritual interest questionnaire — because, she later learned, she looked alone. She checked yes, walked through the gospel, and placed her faith in Christ.</p>
+        <p>Since then she has surrendered her life to Jesus and gone on summer mission to Estonia to share the hope that changed her life.</p>
+        <a class="btn btn-dark vid-link" href="https://www.youtube.com/watch?v=CFOdEYJoXdo">Watch Madi's story · 6 min</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band gray" id="moment">
+    <div class="wrap">
+      <p class="kicker">The moment we're in</p>
+      <h2>Students are <em>open to Christ</em></h2>
+      <p>Research groups like Barna call Gen Z the Open Generation, and Bible sales jumped 22% last year as students search for hope (<a href="https://www.wsj.com/business/media/sales-of-bibles-are-booming-fueled-by-first-time-buyers-and-new-versions-d402460e">Wall Street Journal</a>). Students who grew up with no church background are showing up on our campuses spiritually curious. We're seeing it firsthand:</p>
+      <div class="stats">
+        <div class="stat">
+          <span class="tag">Win</span>
+          <b>1 in 9</b>
+          <h3>Students placing faith in Christ</h3>
+          <p>1 in every 9 students we share the gospel with is placing their faith in Christ.</p>
+        </div>
+        <div class="stat">
+          <span class="tag">Build</span>
+          <b>40+</b>
+          <h3>Student leaders</h3>
+          <p>Students leading students — in Bible studies, discipleship groups and evangelism on campus.</p>
+        </div>
+        <div class="stat">
+          <span class="tag">Send</span>
+          <b>Top 3</b>
+          <h3>In the nation for sending</h3>
+          <p>UCCS ranks among the top 3 Cru movements in the country for sending students on mission — five years running.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" id="mission">
+    <div class="wrap">
+      <div class="mission">
+        <div>
+          <p class="kicker">What we do</p>
+          <p class="quote">Turning lost students into <strong>lifelong, Christ-centered, multiplying disciples.</strong></p>
+          <p>We are on campus every day — winning students to Christ, building them as disciples, and sending them to reach the world. From UCCS to Estonia, God is raising up a missionary force of college students.</p>
+        </div>
+        <figure><img src="images/gathering.webp" alt="Students worshiping together at a Cru gathering" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="stories">
+    <div class="wrap">
+      <p class="kicker">Hear from our students</p>
+      <h2>More lives being <em>changed</em></h2>
+      <div class="videos" id="videos"></div>
+    </div>
+  </section>
+
+  <section class="band lemon" id="help">
+    <div class="wrap help">
+      <div>
+        <p class="kicker">Will you help us?</p>
+        <h2>Hold the rope <em>with us</em></h2>
+        <p class="lead">Students like Madi hear the gospel because people like you hold the rope.</p>
+        <p>Our partners make it possible for us to be on campus every day — handing a questionnaire to the student who looks alone, opening God's Word in a Bible study, and sending students out to reach the world.</p>
+        <p>We are funded entirely by individuals, churches, and families who want to partner together in reaching the next generation with the good news of Jesus.</p>
+        <p>Will you partner with us by making a monthly commitment of $200 or some other amount significant to you, so we can be fully resourced to reach students for Christ?</p>
+        <p>You'll hear from us regularly through our prayer letter: what's happening on campus, how the Lord is working in students' lives, and where we need prayer.</p>
+      </div>
+      <div class="goal">
+        <b>10</b>
+        <h3>New partners at $200 a month</h3>
+        <p>We are trusting the Lord for 10 new financial partners to join our team at $200 a month, or another amount significant to you.</p>
+        <a class="btn" href="https://give.cru.org/0621651?modal=give-gift&amp;d=0621651">Become a financial partner</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band gray" id="next">
+    <div class="wrap">
+      <p class="kicker">Next steps</p>
+      <h2>We'd love <em>to meet you</em></h2>
+      <p>We'd love the opportunity to meet you and share more about our ministry!</p>
+      <div class="steps-main">
+        <a class="step big primary" href="https://give.cru.org/0621651?modal=give-gift&amp;d=0621651">
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40s-14-8.5-14-19a8 8 0 0 1 14-5.3A8 8 0 0 1 38 21c0 10.5-14 19-14 19z"/><path d="M17 22h14M24 15v14"/></svg>
+          <strong>Become a financial partner</strong><span>Give monthly, annually or one time</span></a>
+        <a class="step big" href="https://calendar.app.google/Ke9zQtRQYsrtoMRx7">
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 20h24v8a10 10 0 0 1-10 10h-4A10 10 0 0 1 9 28z"/><path d="M33 23h3a4 4 0 0 1 0 8h-4M7 42h28M17 8c-2 3 2 5 0 8M24 8c-2 3 2 5 0 8"/></svg>
+          <strong>Set up a conversation</strong><span>Grab a time for coffee or a call</span></a>
+      </div>
+      <div class="steps">
+        <a class="step" href="https://give.cru.org/0621651">
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20h32v8H8zM11 28h26v13H11zM24 20v21M24 20c-4 0-9-1-9-5s5-4 9 5c4-9 9-9 9-5s-5 5-9 5"/></svg>
+          <strong>More ways to give</strong><span>IRA, donor-advised fund or stock</span></a>
+        <a class="step" href="https://www.ministryupdates.org/stapleton">
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 8h22l6 6v26H10z"/><path d="M16 18h16M16 24h16M16 30h10"/></svg>
+          <strong>Read our prayer letter</strong><span>Our latest update from campus</span></a>
+        <a class="step" href="mailto:nick.stapleton@cru.org,amy.stapleton@cru.org?subject=Cru%20Partnership%20Interest">
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 12h34v24H7z"/><path d="M7 13l17 13 17-13"/></svg>
+          <strong>Email Nick and Amy</strong><span>nick.stapleton@cru.org<br>amy.stapleton@cru.org</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Nick &amp; Amy Stapleton · Campus ministers with Cru in Southern Colorado</span>
+    <a href="https://give.cru.org/0621651?modal=give-gift&amp;d=0621651">Partner with us</a>
+  </div>
+</footer>
+
+<script>
+{
+  // ▼ Edit these to change the "More stories" videos (Madi's featured video is in the HTML above) on the page (title, short line, YouTube id).
+  const VIDEOS = [
+    {id: "7m4MiG_x49c", title: "Students Reaching Students", note: "Changing lives in Southern Colorado."},
+    {id: "Hn9SsBKS9fU", title: "How God Is Using Cru", note: "Changed lives in Southern Colorado."}
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const playIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#000"/></svg>';
+  const box = document.getElementById("videos");
+  box.innerHTML = VIDEOS.map(v => `
+    <a class="vid" href="https://www.youtube.com/watch?v=${esc(v.id)}" data-id="${esc(v.id)}">
+      <div class="thumb">
+        <img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
+        <span class="play">${playIcon}</span>
+      </div>
+      <h3>${esc(v.title)}</h3>
+      <p>${esc(v.note)}</p>
+    </a>`).join("");
+  // Play in place on the real site; inside a preview frame, just open YouTube.
+  const framed = window.self !== window.top;
+  document.addEventListener("click", e => {
+    const a = e.target.closest(".vid, .vid-link");
+    if (!a || framed) return;
+    e.preventDefault();
+    const card = a.classList.contains("vid-link") ? document.querySelector("#madi .vid") : a;
+    const t = card.querySelector(".thumb");
+    if (t.querySelector("iframe")) return;
+    card.scrollIntoView({behavior: "smooth", block: "center"});
+    t.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(card.dataset.id)}?autoplay=1&rel=0" title="Student story video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  });
+  document.getElementById("yr").textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
