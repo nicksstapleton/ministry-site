@@ -65,8 +65,8 @@ a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid #FFD00
 .hero .wrap{position:relative;z-index:1;width:100%;padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(40px,6vw,88px)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero-photo{margin:0}
-.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
-@media (max-width:760px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-photo img{aspect-ratio:4/3;object-position:50% 22%}}
+.hero-photo img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+@media (max-width:760px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-photo img{aspect-ratio:4/3;object-position:50% 28%}}
 .hero h1{font-size:clamp(40px,6.4vw,76px);max-width:15ch;color:#fff}
 .hero h1 em{color:#FFD000}
 .hero .kicker{color:rgba(255,255,255,.85)}
@@ -96,7 +96,7 @@ a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid #FFD00
 
 /* who we are */
 .who{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
-.photos img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;background:#e2e0de;border-radius:4px}
+.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 50%;background:#e2e0de;border-radius:4px}
 .who h2{margin-bottom:22px}
 .campuses{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 22px;padding:0;list-style:none}
 .campuses li{font-size:14px;font-weight:600;color:#000;background:#FFD000;padding:6px 12px;border-radius:4px}
@@ -225,7 +225,6 @@ footer a{color:#FFD000;font-weight:600}
         <blockquote class="pq">“I always wondered if anybody really saw me. But now I know that only God fully sees me and fully loves me.”</blockquote>
         <p>Madi spent most of her life feeling alone. During her first week at UCCS, someone from Cru handed her a spiritual interest questionnaire — because, she later learned, she looked alone. She checked yes, walked through the gospel, and placed her faith in Christ.</p>
         <p>Since then she has surrendered her life to Jesus and gone on summer mission to Estonia to share the hope that changed her life.</p>
-        <a class="btn btn-dark vid-link" href="https://www.youtube.com/watch?v=CFOdEYJoXdo">Watch Madi's story · 6 min</a>
       </div>
     </div>
   </section>
@@ -356,10 +355,10 @@ footer a{color:#FFD000;font-weight:600}
   // Play in place on the real site; inside a preview frame, just open YouTube.
   const framed = window.self !== window.top;
   document.addEventListener("click", e => {
-    const a = e.target.closest(".vid, .vid-link");
+    const a = e.target.closest(".vid");
     if (!a || framed) return;
     e.preventDefault();
-    const card = a.classList.contains("vid-link") ? document.querySelector("#madi .vid") : a;
+    const card = a;
     const t = card.querySelector(".thumb");
     if (t.querySelector("iframe")) return;
     card.scrollIntoView({behavior: "smooth", block: "center"});
